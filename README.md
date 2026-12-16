@@ -8,9 +8,9 @@ There are a number of rules restricting squad selection, which can be found on t
  |Season|Total points|Global Ranking|Global Percentile|
  |------|------------|--------------|-----------------|
  |2024/2025|2181|3127383|27%|
- |2025/2026|801|2990223|26%|
+ |2025/2026|848|2536044|22%|
  
- _*last updated: 2026-12-13 10:31:30_
+ _*last updated: 2026-12-16 10:26:31_
 
 ## Scripts
 
