@@ -10,7 +10,7 @@ There are a number of rules restricting squad selection, which can be found on t
  |2024/2025|2181|3127383|27%|
  |2025/2026|848|2536044|22%|
  
- _*last updated: 2026-12-16 10:26:31_
+ _*last updated: 2026-12-19 02:53:08_
 
 ## Scripts
 
